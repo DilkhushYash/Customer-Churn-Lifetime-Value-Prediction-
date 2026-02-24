@@ -1,0 +1,108 @@
+# ─────────────────────────────────────────
+#  Python / Backend
+# ─────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pycache
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env/
+
+# Environment variables
+.env
+.env.*
+*.env
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+*.egg
+.eggs/
+
+# Test & coverage
+.pytest_cache/
+.coverage
+htmlcov/
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# ─────────────────────────────────────────
+#  ML Models & Large Artifacts
+# ─────────────────────────────────────────
+# Pickle / joblib model files (large binaries — store via DVC or Git LFS)
+*.pkl
+*.pickle
+*.joblib
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.onnx
+
+# ─────────────────────────────────────────
+#  Datasets
+# ─────────────────────────────────────────
+Churn_dataset/
+Online_retail_datatset/
+data/
+datasets/
+*.csv
+*.xlsx
+*.xls
+*.json.gz
+*.parquet
+
+# ─────────────────────────────────────────
+#  Node.js / Frontend
+# ─────────────────────────────────────────
+node_modules/
+.pnp
+.pnp.js
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Vite / build output
+frontend/dist/
+frontend/build/
+.vite/
+
+# ─────────────────────────────────────────
+#  OS & Editor
+# ─────────────────────────────────────────
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# VS Code
+.vscode/
+!.vscode/extensions.json
+
+# JetBrains IDEs
+.idea/
+*.iml
+
+# ─────────────────────────────────────────
+#  Misc
+# ─────────────────────────────────────────
+*.bak
+*.swp
+*.tmp
+*.temp
